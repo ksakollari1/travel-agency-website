@@ -1,6 +1,6 @@
 <?php
-// Enable error reporting for debugging (disable in production)
-error_reporting(E_ALL);
+// Disable error reporting in production
+error_reporting(0);
 ini_set('display_errors', 0);
 
 // Set content type to JSON
@@ -89,6 +89,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
     
     // Prepare email content
+    // TODO: Move email address to configuration file or environment variable
     $to = 'info@travelworld.com'; // Replace with your email
     $subject = 'New Booking Request from ' . $name;
     

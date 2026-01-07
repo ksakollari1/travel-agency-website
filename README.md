@@ -63,7 +63,7 @@ To customize the website:
 1. Update destination information in `index.html`
 2. Modify color scheme in `style.css` (CSS variables in `:root`)
 3. Change contact information in both `index.html` and `booking.php`
-4. Replace placeholder images with your own
+4. Replace placeholder images with your own (images currently use Unsplash URLs - consider hosting locally for production)
 
 ## 📧 Contact
 
